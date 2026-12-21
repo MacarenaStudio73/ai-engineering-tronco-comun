@@ -1,0 +1,241 @@
+id,fecha_creacion,centro,tienda,solicitante_rut,solicitante_email,descripcion,categoria,estado,fecha_cierre
+1,08-10-2026 06:55,centro-maiten,Deportes Cumbre,16.850.212-5,tienda21@ejemplo.cl,Luminaria de la vitrina apagada,,Abierto,
+2,24-11-2026 10:07,centro-quillay,Tienda Aurora,14.897.688-0,tienda83@ejemplo.cl,Alarma de la tienda suena sola,,resuelto,26-11-2026 03:07
+3,2026-09-26,centro-roble,Deportes Cumbre,13.798.246-3,tienda63@ejemplo.cl,Cortina metálica no baja,seguridad,en curso,
+4,19-09-2026 22:26,centro-maiten,Café Brisa,16.704.861-7,tienda47@ejemplo.cl,Se cortó la luz en la bodega,,Cerrado,2026-09-23
+5,19-11-2026 17:03,centro-quillay,Óptica Lince,12.923.183-1,tienda99@ejemplo.cl,Alarma de la tienda suena sola,seguridad,abierta,
+6,21/11/2026,centro-roble,Tienda Aurora,15.486.740-6,tienda9@ejemplo.cl,Calefacción no prende,climatizacion,cerrada,25/11/2026
+7,24-10-2026 07:32,centro-maiten,Juguetes Pampa,21.305.043-5,tienda2@ejemplo.cl,POS no conecta con el servidor,,Cerrado,2026-10-26
+8,02-09-2026 07:25,centro-maiten,Deportes Cumbre,11.750.485-9,tienda9@ejemplo.cl,Hace demasiado calor en el local,climatizacion,abierta,
+9,2026-11-24,centro-alerce,Café Brisa,8.464.961-9,tienda24@ejemplo.cl,Vidrio de fachada muy sucio,limpieza,ABIERTO,
+10,08/10/2026,centro-roble,Óptica Lince,9.225.398-8,tienda87@ejemplo.cl,Calefacción no prende,climatizacion,resuelto,09-10-2026 07:12
+11,28-11-2026 07:23,centro-roble,Café Brisa,13.898.469-9,tienda74@ejemplo.cl,Hace demasiado calor en el local,,CERRADO,01-12-2026 04:23
+12,2026-10-02,centro-maiten,Óptica Lince,19.547.763-9,tienda28@ejemplo.cl,Cámara del acceso no graba,seguridad,en curso,
+13,2026-09-08,centro-quillay,Juguetes Pampa,12.988.203-4,tienda63@ejemplo.cl,Lector de códigos no responde,,CERRADO,13-09-2026 02:08
+14,28/10/2026,centro-roble,Librería Faro,16.724.099-2,tienda75@ejemplo.cl,Persona sospechosa merodeando la bodega,seguridad,CERRADO,01/11/2026
+15,28/09/2026,centro-alerce,Café Brisa,8.734.838-5,tienda42@ejemplo.cl,Puerta del montacargas no cierra,ascensores_escaleras,Cerrado,02-10-2026 12:39
+16,24-09-2026 11:21,centro-maiten,Librería Faro,12.519.389-7,tienda26@ejemplo.cl,Ascensor de carga atascado en piso 2,,cerrada,26-09-2026 18:21
+17,11-11-2026 05:07,centro-roble,Farmacia Ceibo,18.081.350-0,tienda2@ejemplo.cl,POS no conecta con el servidor,sistemas,Abierto,
+18,03-12-2026 11:07,centro-roble,Café Brisa,8.843.145-6,tienda33@ejemplo.cl,No funciona la impresora de boletas,,ABIERTO,
+19,11/11/2026,centro-alerce,Juguetes Pampa,20.467.643-7,tienda62@ejemplo.cl,Derrame en el pasillo frente a la tienda,limpieza,resuelto,15/11/2026
+20,2026-10-03,centro-roble,Zapatería Norte,23.748.708-7,tienda43@ejemplo.cl,Enchufe del mesón echa chispas,electricidad,abierta,
+21,03/10/2026,centro-alerce,Farmacia Ceibo,19.673.657-3,tienda5@ejemplo.cl,Tablero eléctrico salta cada mañana,electricidad,resuelto,2026-10-08
+22,23-11-2026 17:51,centro-quillay,Tienda Aurora,21.506.248-1,tienda66@ejemplo.cl,Escalera mecánica frente al local detenida,,cerrada,2026-11-24
+23,20/10/2026,centro-roble,Café Brisa,12.206.635-5,tienda99@ejemplo.cl,Wifi del local caído,,Cerrado,2026-10-21
+24,2026-11-28,centro-maiten,Farmacia Ceibo,12.152.154-7,tienda5@ejemplo.cl,Se cortó la luz en la bodega,,Cerrado,02/12/2026
+25,15/09/2026,centro-roble,Zapatería Norte,20.861.691-9,tienda45@ejemplo.cl,Puerta del montacargas no cierra,,cerrada,2026-09-19
+26,2026-11-14,centro-quillay,Zapatería Norte,21.308.486-0,tienda83@ejemplo.cl,Ruido fuerte en escalera mecánica,,cerrada,2026-11-16
+27,2026-10-16,centro-quillay,Café Brisa,18.960.318-5,tienda65@ejemplo.cl,Se cortó la luz en la bodega,electricidad,Abierto,
+28,06/11/2026,centro-roble,Librería Faro,12.435.105-7,tienda19@ejemplo.cl,Luminaria de la vitrina apagada,,en curso,
+29,04/11/2026,centro-alerce,Deportes Cumbre,21.528.577-4,tienda61@ejemplo.cl,Ruido fuerte en escalera mecánica,,ABIERTO,
+30,26-09-2026 13:02,centro-maiten,Tienda Aurora,9.069.162-7,tienda92@ejemplo.cl,Lector de códigos no responde,,Cerrado,27-09-2026 17:02
+31,05/11/2026,centro-alerce,Farmacia Ceibo,12.670.293-0,tienda37@ejemplo.cl,Lector de códigos no responde,sistemas,en curso,
+32,2026-11-01,centro-roble,Deportes Cumbre,18.341.134-9,tienda26@ejemplo.cl,Luminaria de la vitrina apagada,,abierta,
+33,03/12/2026,centro-maiten,Farmacia Ceibo,22.064.632-7,tienda29@ejemplo.cl,Puerta del montacargas no cierra,ascensores_escaleras,cerrada,06/12/2026
+34,2026-11-30,centro-quillay,Librería Faro,19.779.373-2,tienda96@ejemplo.cl,Persona sospechosa merodeando la bodega,seguridad,resuelto,04-12-2026 07:25
+35,17/11/2026,centro-quillay,Juguetes Pampa,22.291.341-1,tienda31@ejemplo.cl,Ascensor de carga atascado en piso 2,,Cerrado,21-11-2026 05:24
+36,09-09-2026 16:14,centro-alerce,Librería Faro,12.437.192-9,tienda97@ejemplo.cl,No funciona la impresora de boletas,sistemas,cerrada,11-09-2026 17:14
+37,16/10/2026,centro-quillay,Tienda Aurora,8.001.069-9,tienda5@ejemplo.cl,Luminaria de la vitrina apagada,electricidad,resuelto,2026-10-19
+38,19/09/2026,centro-roble,Librería Faro,18.142.301-3,tienda33@ejemplo.cl,Enchufe del mesón echa chispas,electricidad,ABIERTO,
+39,2026-09-03,centro-alerce,Farmacia Ceibo,20.106.117-2,tienda62@ejemplo.cl,Lector de códigos no responde,sistemas,CERRADO,04/09/2026
+40,27/11/2026,centro-roble,Zapatería Norte,16.456.874-1,tienda10@ejemplo.cl,Gotea agua del ducto de clima,climatizacion,cerrada,29-11-2026 21:17
+41,08/09/2026,centro-roble,Farmacia Ceibo,22.926.285-8,tienda22@ejemplo.cl,Tablero eléctrico salta cada mañana,,ABIERTO,
+42,09-12-2026 23:14,centro-roble,Café Brisa,19.872.014-3,tienda95@ejemplo.cl,Vidrio de fachada muy sucio,limpieza,CERRADO,12-12-2026 19:14
+43,2026-12-04,centro-roble,Óptica Lince,19.948.745-0,tienda20@ejemplo.cl,Gotea agua del ducto de clima,climatizacion,en curso,
+44,2026-09-13,centro-quillay,Zapatería Norte,13.288.305-K,tienda84@ejemplo.cl,Se cortó la luz en la bodega,electricidad,ABIERTO,
+45,30-09-2026 15:37,centro-alerce,Café Brisa,12.162.159-2,tienda39@ejemplo.cl,Persona sospechosa merodeando la bodega,,Abierto,
+46,05-10-2026 03:20,centro-maiten,Farmacia Ceibo,12.049.696-4,tienda84@ejemplo.cl,Basureros llenos desde ayer,limpieza,CERRADO,09/10/2026
+47,26/10/2026,centro-quillay,Librería Faro,18.281.694-9,tienda52@ejemplo.cl,Derrame en el pasillo frente a la tienda,,cerrada,30-10-2026 10:59
+48,05/11/2026,centro-maiten,Tienda Aurora,23.038.654-4,tienda69@ejemplo.cl,Hace demasiado calor en el local,climatizacion,Abierto,
+49,24-10-2026 11:23,centro-maiten,Deportes Cumbre,22.089.230-1,tienda53@ejemplo.cl,Basureros llenos desde ayer,limpieza,abierta,
+50,07-11-2026 07:28,centro-quillay,Café Brisa,10.482.146-4,tienda4@ejemplo.cl,Se cortó la luz en la bodega,electricidad,Abierto,
+51,21-11-2026 08:03,centro-quillay,Tienda Aurora,20.440.017-2,tienda91@ejemplo.cl,Se cortó la luz en la bodega,electricidad,Cerrado,2026-11-25
+52,2026-12-08,centro-quillay,Óptica Lince,8.121.141-8,tienda77@ejemplo.cl,Gotea agua del ducto de clima,climatizacion,Abierto,
+53,13/11/2026,centro-roble,Deportes Cumbre,20.775.584-2,tienda36@ejemplo.cl,Escalera mecánica frente al local detenida,ascensores_escaleras,CERRADO,17/11/2026
+54,2026-09-10,centro-roble,Zapatería Norte,12.644.905-4,tienda27@ejemplo.cl,Aire acondicionado no enfría,climatizacion,Cerrado,11-09-2026 13:00
+55,2026-09-13,centro-maiten,Óptica Lince,21.905.008-9,tienda27@ejemplo.cl,Basureros llenos desde ayer,limpieza,resuelto,18/09/2026
+56,23/11/2026,centro-quillay,Deportes Cumbre,16.361.443-K,tienda18@ejemplo.cl,Cortina metálica no baja,seguridad,cerrada,24-11-2026 00:31
+57,03/09/2026,centro-alerce,Óptica Lince,9.241.755-7,tienda47@ejemplo.cl,Escalera mecánica frente al local detenida,,ABIERTO,
+58,06-11-2026 06:02,centro-roble,Librería Faro,19.434.562-3,tienda71@ejemplo.cl,Puerta del montacargas no cierra,ascensores_escaleras,Cerrado,09/11/2026
+59,2026-09-06,centro-maiten,Juguetes Pampa,10.358.388-8,tienda73@ejemplo.cl,Calefacción no prende,climatizacion,resuelto,08/09/2026
+60,12-11-2026 05:29,centro-alerce,Deportes Cumbre,11.164.080-7,tienda49@ejemplo.cl,Baño de personal sin aseo,limpieza,ABIERTO,
+61,18-09-2026 02:29,centro-alerce,Farmacia Ceibo,19.806.856-K,tienda3@ejemplo.cl,Ruido fuerte en escalera mecánica,,resuelto,2026-09-18
+62,03/12/2026,centro-roble,Juguetes Pampa,18.920.874-K,tienda35@ejemplo.cl,Enchufe del mesón echa chispas,electricidad,Cerrado,04-12-2026 18:43
+63,07-09-2026 15:03,centro-roble,Librería Faro,12.616.119-0,tienda45@ejemplo.cl,Basureros llenos desde ayer,,ABIERTO,
+64,2026-09-23,centro-maiten,Tienda Aurora,18.733.857-3,tienda28@ejemplo.cl,No funciona la impresora de boletas,sistemas,ABIERTO,
+65,30-10-2026 06:23,centro-roble,Librería Faro,21.519.651-8,tienda67@ejemplo.cl,Vidrio de fachada muy sucio,,ABIERTO,
+66,20/09/2026,centro-alerce,Zapatería Norte,14.953.397-4,tienda50@ejemplo.cl,Enchufe del mesón echa chispas,,abierta,
+67,2026-11-30,centro-alerce,Café Brisa,19.130.180-3,tienda48@ejemplo.cl,Wifi del local caído,,cerrada,01/12/2026
+68,2026-09-29,centro-roble,Óptica Lince,22.672.331-5,tienda54@ejemplo.cl,Gotea agua del ducto de clima,,resuelto,2026-10-02
+69,05-10-2026 20:09,centro-alerce,Café Brisa,14.671.221-5,tienda97@ejemplo.cl,POS no conecta con el servidor,,cerrada,08/10/2026
+70,06-09-2026 21:18,centro-roble,Tienda Aurora,10.023.529-3,tienda21@ejemplo.cl,Alarma de la tienda suena sola,seguridad,abierta,
+71,08/10/2026,centro-maiten,Juguetes Pampa,8.756.603-K,tienda30@ejemplo.cl,Puerta del montacargas no cierra,,resuelto,2026-10-11
+72,24-10-2026 04:29,centro-roble,Óptica Lince,13.442.478-8,tienda98@ejemplo.cl,Baño de personal sin aseo,limpieza,resuelto,26-10-2026 11:29
+73,05-12-2026 20:19,centro-quillay,Librería Faro,9.406.574-7,tienda58@ejemplo.cl,Calefacción no prende,climatizacion,Cerrado,09-12-2026 23:19
+74,20-09-2026 02:20,centro-maiten,Óptica Lince,15.528.045-K,tienda83@ejemplo.cl,Se cortó la luz en la bodega,electricidad,resuelto,20-09-2026 11:20
+75,2026-09-11,centro-quillay,Librería Faro,15.504.810-7,tienda17@ejemplo.cl,Ascensor de carga atascado en piso 2,ascensores_escaleras,ABIERTO,
+76,12/09/2026,centro-quillay,Deportes Cumbre,14.273.620-9,tienda80@ejemplo.cl,Vidrio de fachada muy sucio,,cerrada,15/09/2026
+77,08-10-2026 09:35,centro-roble,Café Brisa,16.055.394-4,tienda40@ejemplo.cl,Derrame en el pasillo frente a la tienda,limpieza,Cerrado,11-10-2026 17:35
+78,2026-12-02,centro-roble,Librería Faro,20.935.231-1,tienda65@ejemplo.cl,Lector de códigos no responde,sistemas,ABIERTO,
+79,07/10/2026,centro-alerce,Óptica Lince,20.384.705-K,tienda66@ejemplo.cl,Hace demasiado calor en el local,climatizacion,Cerrado,12/10/2026
+80,19/11/2026,centro-roble,Óptica Lince,9.818.176-8,tienda10@ejemplo.cl,Derrame en el pasillo frente a la tienda,,resuelto,21/11/2026
+81,20/10/2026,centro-maiten,Óptica Lince,10.406.399-3,tienda71@ejemplo.cl,No funciona la impresora de boletas,,Cerrado,23/10/2026
+82,27-11-2026 08:41,centro-alerce,Librería Faro,10.376.882-9,tienda77@ejemplo.cl,Escalera mecánica frente al local detenida,ascensores_escaleras,abierta,
+83,2026-10-24,centro-alerce,Café Brisa,22.277.035-1,tienda84@ejemplo.cl,Aire acondicionado no enfría,,resuelto,26/10/2026
+84,20-11-2026 21:22,centro-roble,Óptica Lince,14.952.359-6,tienda1@ejemplo.cl,Wifi del local caído,sistemas,resuelto,2026-11-20
+85,24/11/2026,centro-alerce,Farmacia Ceibo,23.617.052-7,tienda35@ejemplo.cl,Basureros llenos desde ayer,limpieza,Abierto,
+86,29/09/2026,centro-alerce,Farmacia Ceibo,16.662.687-0,tienda59@ejemplo.cl,Ascensor de carga atascado en piso 2,,Cerrado,30-09-2026 08:07
+87,23-11-2026 09:11,centro-roble,Librería Faro,21.428.686-6,tienda91@ejemplo.cl,Puerta del montacargas no cierra,ascensores_escaleras,en curso,
+88,20-10-2026 20:14,centro-alerce,Deportes Cumbre,15.377.855-8,tienda17@ejemplo.cl,Hace demasiado calor en el local,climatizacion,Abierto,
+89,17-11-2026 08:49,centro-quillay,Óptica Lince,19.780.560-9,tienda24@ejemplo.cl,Lector de códigos no responde,sistemas,Cerrado,19-11-2026 12:49
+90,01-10-2026 00:53,centro-quillay,Farmacia Ceibo,10.438.667-9,tienda27@ejemplo.cl,Wifi del local caído,sistemas,Cerrado,05/10/2026
+91,09/10/2026,centro-quillay,Juguetes Pampa,18.628.627-8,tienda30@ejemplo.cl,Gotea agua del ducto de clima,climatizacion,Abierto,
+92,2026-09-04,centro-alerce,Deportes Cumbre,11.977.553-1,tienda96@ejemplo.cl,Baño de personal sin aseo,,en curso,
+93,04/12/2026,centro-roble,Óptica Lince,12.217.839-0,tienda75@ejemplo.cl,POS no conecta con el servidor,sistemas,en curso,
+94,2026-10-02,centro-roble,Tienda Aurora,19.299.481-0,tienda3@ejemplo.cl,Puerta del montacargas no cierra,ascensores_escaleras,ABIERTO,
+95,2026-09-27,centro-maiten,Juguetes Pampa,9.166.141-1,tienda31@ejemplo.cl,Vidrio de fachada muy sucio,limpieza,resuelto,29/09/2026
+96,26/11/2026,centro-maiten,Farmacia Ceibo,13.666.793-9,tienda81@ejemplo.cl,Se cortó la luz en la bodega,,Abierto,
+97,08/10/2026,centro-maiten,Tienda Aurora,16.297.407-6,tienda31@ejemplo.cl,Aire acondicionado no enfría,climatizacion,Cerrado,13-10-2026 00:04
+98,2026-10-03,centro-roble,Librería Faro,16.604.010-8,tienda70@ejemplo.cl,Persona sospechosa merodeando la bodega,seguridad,CERRADO,2026-10-06
+99,2026-11-09,centro-maiten,Óptica Lince,10.464.614-K,tienda15@ejemplo.cl,Gotea agua del ducto de clima,climatizacion,abierta,
+100,01/11/2026,centro-alerce,Café Brisa,12.649.468-8,tienda31@ejemplo.cl,Derrame en el pasillo frente a la tienda,,resuelto,05-11-2026 02:41
+101,28/09/2026,centro-alerce,Librería Faro,14.265.862-3,tienda71@ejemplo.cl,Basureros llenos desde ayer,limpieza,cerrada,01-10-2026 22:58
+102,18/10/2026,centro-alerce,Deportes Cumbre,11.863.394-6,tienda17@ejemplo.cl,Calefacción no prende,,Cerrado,21/10/2026
+103,10-11-2026 22:14,centro-quillay,Café Brisa,8.388.071-6,tienda65@ejemplo.cl,Se cortó la luz en la bodega,electricidad,Abierto,
+104,2026-10-18,centro-quillay,Deportes Cumbre,16.524.822-8,tienda80@ejemplo.cl,Escalera mecánica frente al local detenida,ascensores_escaleras,resuelto,22/10/2026
+105,23-11-2026 11:05,centro-maiten,Café Brisa,12.221.630-6,tienda1@ejemplo.cl,Cámara del acceso no graba,seguridad,cerrada,24/11/2026
+106,01-12-2026 18:41,centro-alerce,Deportes Cumbre,11.430.949-4,tienda63@ejemplo.cl,Alarma de la tienda suena sola,seguridad,Abierto,
+107,2026-10-13,centro-maiten,Librería Faro,13.548.308-7,tienda63@ejemplo.cl,Escalera mecánica frente al local detenida,ascensores_escaleras,ABIERTO,
+108,2026-09-13,centro-maiten,Café Brisa,23.445.229-0,tienda71@ejemplo.cl,Ruido fuerte en escalera mecánica,ascensores_escaleras,cerrada,14-09-2026 11:50
+109,06/11/2026,centro-alerce,Zapatería Norte,12.766.796-9,tienda17@ejemplo.cl,Lector de códigos no responde,sistemas,Abierto,
+110,05-11-2026 19:43,centro-roble,Farmacia Ceibo,11.038.410-6,tienda31@ejemplo.cl,Derrame en el pasillo frente a la tienda,,CERRADO,09/11/2026
+111,2026-09-17,centro-alerce,Farmacia Ceibo,13.222.640-7,tienda71@ejemplo.cl,Luminaria de la vitrina apagada,electricidad,Cerrado,2026-09-20
+112,22-10-2026 03:50,centro-alerce,Café Brisa,16.818.206-6,tienda57@ejemplo.cl,Persona sospechosa merodeando la bodega,,en curso,
+113,25/11/2026,centro-alerce,Deportes Cumbre,19.320.412-0,tienda8@ejemplo.cl,Wifi del local caído,,CERRADO,30-11-2026 00:33
+114,2026-10-05,centro-roble,Librería Faro,22.573.089-K,tienda31@ejemplo.cl,Calefacción no prende,climatizacion,Abierto,
+115,2026-09-20,centro-roble,Librería Faro,22.441.781-0,tienda46@ejemplo.cl,Enchufe del mesón echa chispas,electricidad,resuelto,2026-09-25
+116,24/09/2026,centro-maiten,Farmacia Ceibo,22.718.602-K,tienda36@ejemplo.cl,Calefacción no prende,,Cerrado,29/09/2026
+117,09-12-2026 20:03,centro-maiten,Juguetes Pampa,23.668.449-0,tienda72@ejemplo.cl,Ascensor de carga atascado en piso 2,ascensores_escaleras,CERRADO,14/12/2026
+118,26-09-2026 10:53,centro-maiten,Óptica Lince,9.301.299-2,tienda67@ejemplo.cl,Ascensor de carga atascado en piso 2,ascensores_escaleras,resuelto,2026-09-30
+119,08/11/2026,centro-maiten,Tienda Aurora,17.665.721-9,tienda31@ejemplo.cl,Escalera mecánica frente al local detenida,,Abierto,
+120,01-11-2026 07:26,centro-alerce,Café Brisa,18.724.778-0,tienda82@ejemplo.cl,Wifi del local caído,sistemas,Cerrado,2026-11-02
+121,2026-09-29,centro-maiten,Café Brisa,12.386.913-3,tienda1@ejemplo.cl,Alarma de la tienda suena sola,seguridad,abierta,
+122,2026-09-05,centro-maiten,Zapatería Norte,20.091.527-5,tienda16@ejemplo.cl,Luminaria de la vitrina apagada,electricidad,Abierto,
+123,25/09/2026,centro-maiten,Tienda Aurora,18.899.496-2,tienda1@ejemplo.cl,Gotea agua del ducto de clima,climatizacion,ABIERTO,
+124,2026-11-19,centro-quillay,Zapatería Norte,20.059.364-2,tienda76@ejemplo.cl,Cámara del acceso no graba,seguridad,cerrada,23/11/2026
+125,19-11-2026 00:24,centro-alerce,Deportes Cumbre,20.586.806-2,tienda44@ejemplo.cl,Gotea agua del ducto de clima,climatizacion,Cerrado,21/11/2026
+126,06/10/2026,centro-maiten,Juguetes Pampa,19.491.534-9,tienda10@ejemplo.cl,Tablero eléctrico salta cada mañana,,Cerrado,09-10-2026 09:16
+127,2026-10-08,centro-maiten,Zapatería Norte,14.906.545-8,tienda26@ejemplo.cl,Puerta del montacargas no cierra,,resuelto,12-10-2026 03:32
+128,2026-11-14,centro-alerce,Librería Faro,21.353.602-8,tienda7@ejemplo.cl,Cámara del acceso no graba,,Abierto,
+129,12-10-2026 05:18,centro-quillay,Librería Faro,14.087.239-3,tienda76@ejemplo.cl,Ruido fuerte en escalera mecánica,ascensores_escaleras,cerrada,15-10-2026 20:18
+130,06/11/2026,centro-roble,Farmacia Ceibo,17.404.116-4,tienda18@ejemplo.cl,Gotea agua del ducto de clima,,resuelto,2026-11-08
+131,2026-11-01,centro-alerce,Zapatería Norte,18.923.615-8,tienda19@ejemplo.cl,Puerta del montacargas no cierra,,cerrada,2026-11-01
+132,01-10-2026 00:20,centro-roble,Farmacia Ceibo,20.468.309-3,tienda3@ejemplo.cl,Derrame en el pasillo frente a la tienda,,ABIERTO,
+133,29-11-2026 00:54,centro-quillay,Deportes Cumbre,16.385.309-4,tienda55@ejemplo.cl,POS no conecta con el servidor,sistemas,ABIERTO,
+134,18/11/2026,centro-roble,Farmacia Ceibo,18.261.087-9,tienda34@ejemplo.cl,Gotea agua del ducto de clima,,Abierto,
+135,2026-11-15,centro-maiten,Zapatería Norte,16.339.436-7,tienda41@ejemplo.cl,Puerta del montacargas no cierra,ascensores_escaleras,Abierto,
+136,07/12/2026,centro-quillay,Librería Faro,18.461.655-6,tienda56@ejemplo.cl,No funciona la impresora de boletas,sistemas,resuelto,11/12/2026
+137,03/11/2026,centro-roble,Deportes Cumbre,16.754.654-4,tienda4@ejemplo.cl,POS no conecta con el servidor,sistemas,CERRADO,04-11-2026 21:57
+138,01-12-2026 23:02,centro-roble,Farmacia Ceibo,16.265.442-K,tienda25@ejemplo.cl,Lector de códigos no responde,sistemas,Abierto,
+139,09/12/2026,centro-alerce,Óptica Lince,17.077.894-4,tienda68@ejemplo.cl,Escalera mecánica frente al local detenida,,CERRADO,11-12-2026 06:50
+140,04/12/2026,centro-alerce,Óptica Lince,22.078.920-9,tienda97@ejemplo.cl,Cámara del acceso no graba,seguridad,CERRADO,05/12/2026
+141,2026-10-20,centro-maiten,Juguetes Pampa,8.727.780-1,tienda10@ejemplo.cl,Se cortó la luz en la bodega,,CERRADO,23-10-2026 03:06
+142,02-10-2026 17:51,centro-alerce,Zapatería Norte,19.852.190-6,tienda90@ejemplo.cl,Baño de personal sin aseo,limpieza,Cerrado,03-10-2026 00:51
+143,19-10-2026 02:14,centro-roble,Óptica Lince,10.627.169-0,tienda88@ejemplo.cl,Wifi del local caído,sistemas,ABIERTO,
+144,03/10/2026,centro-alerce,Librería Faro,18.307.516-0,tienda79@ejemplo.cl,Se cortó la luz en la bodega,,cerrada,05/10/2026
+145,27-09-2026 14:00,centro-alerce,Zapatería Norte,22.753.839-2,tienda99@ejemplo.cl,Lector de códigos no responde,,abierta,
+146,06-11-2026 04:06,centro-maiten,Farmacia Ceibo,16.602.149-9,tienda34@ejemplo.cl,Luminaria de la vitrina apagada,,abierta,
+147,29-09-2026 07:51,centro-quillay,Tienda Aurora,21.132.179-2,tienda51@ejemplo.cl,Ascensor de carga atascado en piso 2,ascensores_escaleras,ABIERTO,
+148,01/11/2026,centro-maiten,Tienda Aurora,10.570.475-5,tienda1@ejemplo.cl,Persona sospechosa merodeando la bodega,seguridad,cerrada,05-11-2026 11:51
+149,28/09/2026,centro-maiten,Librería Faro,11.628.059-0,tienda9@ejemplo.cl,Wifi del local caído,sistemas,CERRADO,2026-09-30
+150,07/12/2026,centro-roble,Tienda Aurora,20.282.399-8,tienda28@ejemplo.cl,Hace demasiado calor en el local,,abierta,
+151,2026-11-30,centro-maiten,Farmacia Ceibo,21.836.123-4,tienda24@ejemplo.cl,Gotea agua del ducto de clima,climatizacion,Abierto,
+152,2026-10-30,centro-alerce,Zapatería Norte,21.104.244-3,tienda17@ejemplo.cl,Tablero eléctrico salta cada mañana,,CERRADO,04-11-2026 02:58
+153,2026-09-27,centro-maiten,Café Brisa,15.511.530-0,tienda86@ejemplo.cl,No funciona la impresora de boletas,sistemas,abierta,
+154,2026-09-16,centro-alerce,Farmacia Ceibo,11.817.395-3,tienda22@ejemplo.cl,Baño de personal sin aseo,,Cerrado,2026-09-17
+155,26/10/2026,centro-maiten,Óptica Lince,8.445.362-5,tienda79@ejemplo.cl,Luminaria de la vitrina apagada,electricidad,ABIERTO,
+156,08-10-2026 19:50,centro-roble,Café Brisa,16.297.164-6,tienda37@ejemplo.cl,POS no conecta con el servidor,,en curso,
+157,04-11-2026 14:57,centro-alerce,Librería Faro,10.278.135-K,tienda61@ejemplo.cl,Escalera mecánica frente al local detenida,,en curso,
+158,28-10-2026 19:09,centro-quillay,Librería Faro,12.387.313-0,tienda54@ejemplo.cl,Cortina metálica no baja,,en curso,
+159,2026-12-08,centro-alerce,Tienda Aurora,20.265.772-9,tienda85@ejemplo.cl,Calefacción no prende,climatizacion,cerrada,09-12-2026 11:48
+160,15-11-2026 04:08,centro-maiten,Deportes Cumbre,22.326.262-7,tienda65@ejemplo.cl,Persona sospechosa merodeando la bodega,seguridad,en curso,
+161,2026-11-23,centro-roble,Óptica Lince,10.686.040-8,tienda43@ejemplo.cl,Enchufe del mesón echa chispas,,cerrada,2026-11-23
+162,2026-10-09,centro-maiten,Deportes Cumbre,10.765.063-6,tienda35@ejemplo.cl,Alarma de la tienda suena sola,seguridad,en curso,
+163,17/09/2026,centro-alerce,Juguetes Pampa,12.139.243-7,tienda97@ejemplo.cl,Derrame en el pasillo frente a la tienda,limpieza,ABIERTO,
+164,08/11/2026,centro-roble,Juguetes Pampa,9.274.859-6,tienda26@ejemplo.cl,Wifi del local caído,,CERRADO,10-11-2026 13:50
+165,03-10-2026 09:15,centro-maiten,Zapatería Norte,15.882.312-8,tienda16@ejemplo.cl,Vidrio de fachada muy sucio,limpieza,Cerrado,05/10/2026
+166,26/11/2026,centro-maiten,Zapatería Norte,16.779.216-2,tienda63@ejemplo.cl,Hace demasiado calor en el local,climatizacion,abierta,
+167,29-11-2026 16:56,centro-maiten,Farmacia Ceibo,15.391.394-3,tienda17@ejemplo.cl,POS no conecta con el servidor,,Abierto,
+168,14/10/2026,centro-alerce,Juguetes Pampa,22.545.605-4,tienda61@ejemplo.cl,Puerta del montacargas no cierra,,abierta,
+169,11-10-2026 22:07,centro-maiten,Café Brisa,22.837.464-4,tienda71@ejemplo.cl,Cortina metálica no baja,seguridad,cerrada,2026-10-13
+170,2026-10-19,centro-quillay,Juguetes Pampa,18.881.833-1,tienda76@ejemplo.cl,Cámara del acceso no graba,,en curso,
+171,10/11/2026,centro-quillay,Zapatería Norte,12.287.560-1,tienda70@ejemplo.cl,Persona sospechosa merodeando la bodega,,resuelto,14-11-2026 09:35
+172,2026-10-06,centro-alerce,Zapatería Norte,15.748.720-5,tienda65@ejemplo.cl,Aire acondicionado no enfría,,cerrada,2026-10-09
+173,05-11-2026 13:19,centro-alerce,Juguetes Pampa,8.695.405-2,tienda90@ejemplo.cl,Enchufe del mesón echa chispas,,resuelto,2026-11-06
+174,2026-12-03,centro-alerce,Juguetes Pampa,16.164.792-6,tienda27@ejemplo.cl,Enchufe del mesón echa chispas,,cerrada,08-12-2026 07:50
+175,15-11-2026 22:30,centro-alerce,Café Brisa,9.835.719-K,tienda58@ejemplo.cl,No funciona la impresora de boletas,sistemas,resuelto,17/11/2026
+176,13-09-2026 01:16,centro-alerce,Juguetes Pampa,15.396.505-6,tienda64@ejemplo.cl,Hace demasiado calor en el local,climatizacion,cerrada,13-09-2026 13:16
+177,05-12-2026 20:22,centro-roble,Juguetes Pampa,15.102.537-4,tienda55@ejemplo.cl,Wifi del local caído,sistemas,cerrada,06/12/2026
+178,26/11/2026,centro-quillay,Juguetes Pampa,14.838.875-K,tienda54@ejemplo.cl,Calefacción no prende,climatizacion,Abierto,
+179,2026-09-15,centro-quillay,Zapatería Norte,17.279.412-2,tienda39@ejemplo.cl,Ascensor de carga atascado en piso 2,ascensores_escaleras,cerrada,18-09-2026 12:12
+180,20/11/2026,centro-quillay,Zapatería Norte,15.191.308-3,tienda7@ejemplo.cl,Basureros llenos desde ayer,,abierta,
+181,17-09-2026 12:05,centro-quillay,Zapatería Norte,16.613.062-K,tienda19@ejemplo.cl,Hace demasiado calor en el local,climatizacion,resuelto,2026-09-18
+182,2026-10-10,centro-roble,Farmacia Ceibo,21.854.822-9,tienda49@ejemplo.cl,POS no conecta con el servidor,,CERRADO,12/10/2026
+183,2026-11-29,centro-roble,Tienda Aurora,18.715.980-6,tienda90@ejemplo.cl,Ascensor de carga atascado en piso 2,,Cerrado,30-11-2026 15:14
+184,08-12-2026 11:46,centro-alerce,Café Brisa,10.873.311-K,tienda65@ejemplo.cl,Se cortó la luz en la bodega,electricidad,abierta,
+185,30-09-2026 03:55,centro-quillay,Café Brisa,18.676.837-K,tienda60@ejemplo.cl,Hace demasiado calor en el local,climatizacion,Cerrado,01/10/2026
+186,08-10-2026 05:03,centro-quillay,Juguetes Pampa,20.440.011-3,tienda8@ejemplo.cl,Se cortó la luz en la bodega,electricidad,cerrada,11/10/2026
+187,2026-12-04,centro-quillay,Tienda Aurora,18.614.666-2,tienda93@ejemplo.cl,Basureros llenos desde ayer,,resuelto,2026-12-05
+188,21/09/2026,centro-maiten,Café Brisa,12.916.490-5,tienda13@ejemplo.cl,Wifi del local caído,sistemas,cerrada,2026-09-21
+189,24/10/2026,centro-roble,Zapatería Norte,11.646.534-5,tienda14@ejemplo.cl,Luminaria de la vitrina apagada,,resuelto,25-10-2026 03:25
+190,2026-12-01,centro-roble,Óptica Lince,13.485.296-8,tienda42@ejemplo.cl,Calefacción no prende,climatizacion,ABIERTO,
+191,2026-11-07,centro-quillay,Juguetes Pampa,18.361.065-1,tienda48@ejemplo.cl,Cortina metálica no baja,,cerrada,2026-11-09
+192,06-12-2026 11:46,centro-maiten,Café Brisa,23.760.046-0,tienda26@ejemplo.cl,Se cortó la luz en la bodega,electricidad,en curso,
+193,09-11-2026 11:36,centro-quillay,Zapatería Norte,14.004.534-9,tienda44@ejemplo.cl,Enchufe del mesón echa chispas,,resuelto,10/11/2026
+194,2026-11-04,centro-roble,Juguetes Pampa,8.443.601-1,tienda36@ejemplo.cl,Ruido fuerte en escalera mecánica,ascensores_escaleras,en curso,
+195,11/11/2026,centro-roble,Farmacia Ceibo,20.546.618-5,tienda30@ejemplo.cl,Derrame en el pasillo frente a la tienda,,resuelto,2026-11-14
+196,07/10/2026,centro-roble,Zapatería Norte,10.067.378-9,tienda4@ejemplo.cl,Ascensor de carga atascado en piso 2,ascensores_escaleras,abierta,
+197,2026-09-23,centro-roble,Zapatería Norte,8.135.782-K,tienda40@ejemplo.cl,Gotea agua del ducto de clima,climatizacion,Cerrado,2026-09-26
+198,15-11-2026 20:43,centro-roble,Farmacia Ceibo,18.009.546-2,tienda97@ejemplo.cl,Puerta del montacargas no cierra,,Cerrado,20-11-2026 19:43
+199,03/10/2026,centro-quillay,Farmacia Ceibo,11.057.580-7,tienda9@ejemplo.cl,POS no conecta con el servidor,,en curso,
+200,04-11-2026 23:36,centro-alerce,Café Brisa,13.556.635-7,tienda40@ejemplo.cl,Persona sospechosa merodeando la bodega,seguridad,abierta,
+201,06-10-2026 01:40,centro-roble,Juguetes Pampa,9.479.085-9,tienda78@ejemplo.cl,POS no conecta con el servidor,,Cerrado,09/10/2026
+202,25/09/2026,centro-alerce,Zapatería Norte,19.299.174-9,tienda51@ejemplo.cl,Luminaria de la vitrina apagada,,en curso,
+203,2026-10-03,centro-alerce,Juguetes Pampa,18.990.150-K,tienda66@ejemplo.cl,Puerta del montacargas no cierra,,resuelto,2026-10-08
+204,05/12/2026,centro-quillay,Deportes Cumbre,21.611.009-9,tienda78@ejemplo.cl,Cámara del acceso no graba,,CERRADO,06-12-2026 15:27
+205,2026-09-21,centro-quillay,Café Brisa,19.645.170-6,tienda18@ejemplo.cl,POS no conecta con el servidor,,CERRADO,2026-09-24
+206,2026-11-10,centro-quillay,Tienda Aurora,14.373.577-K,tienda20@ejemplo.cl,Cámara del acceso no graba,seguridad,Cerrado,2026-11-13
+207,05-09-2026 00:16,centro-quillay,Librería Faro,16.229.712-0,tienda8@ejemplo.cl,Ascensor de carga atascado en piso 2,ascensores_escaleras,CERRADO,09-09-2026 20:16
+208,16-11-2026 11:30,centro-quillay,Deportes Cumbre,21.336.210-0,tienda19@ejemplo.cl,No funciona la impresora de boletas,sistemas,resuelto,21/11/2026
+209,2026-10-22,centro-roble,Tienda Aurora,11.550.506-8,tienda26@ejemplo.cl,Se cortó la luz en la bodega,electricidad,en curso,
+210,2026-09-02,centro-alerce,Deportes Cumbre,15.317.438-5,tienda90@ejemplo.cl,Basureros llenos desde ayer,limpieza,Cerrado,04-09-2026 19:43
+211,2026-10-22,centro-quillay,Óptica Lince,20.914.703-3,tienda96@ejemplo.cl,Baño de personal sin aseo,,CERRADO,2026-10-23
+212,18-09-2026 23:03,centro-alerce,Zapatería Norte,15.892.652-0,tienda55@ejemplo.cl,Wifi del local caído,,abierta,
+213,06-12-2026 13:50,centro-roble,Café Brisa,22.094.570-7,tienda26@ejemplo.cl,Calefacción no prende,climatizacion,CERRADO,2026-12-07
+214,27/09/2026,centro-alerce,Deportes Cumbre,8.218.230-6,tienda71@ejemplo.cl,Ruido fuerte en escalera mecánica,ascensores_escaleras,en curso,
+215,2026-09-01,centro-alerce,Tienda Aurora,21.365.233-8,tienda10@ejemplo.cl,Wifi del local caído,,Abierto,
+216,2026-11-03,centro-roble,Farmacia Ceibo,18.090.529-4,tienda93@ejemplo.cl,Puerta del montacargas no cierra,ascensores_escaleras,ABIERTO,
+217,08-10-2026 10:50,centro-maiten,Óptica Lince,20.931.456-8,tienda2@ejemplo.cl,Derrame en el pasillo frente a la tienda,limpieza,Cerrado,2026-10-10
+218,2026-12-06,centro-quillay,Deportes Cumbre,18.058.947-3,tienda83@ejemplo.cl,Puerta del montacargas no cierra,,resuelto,08/12/2026
+219,2026-09-25,centro-quillay,Café Brisa,10.383.510-0,tienda52@ejemplo.cl,Tablero eléctrico salta cada mañana,electricidad,abierta,
+220,09/09/2026,centro-alerce,Tienda Aurora,21.663.381-4,tienda45@ejemplo.cl,Hace demasiado calor en el local,,cerrada,11-09-2026 01:57
+221,2026-09-14,centro-quillay,Juguetes Pampa,14.900.830-6,tienda44@ejemplo.cl,No funciona la impresora de boletas,sistemas,en curso,
+222,16/09/2026,centro-quillay,Deportes Cumbre,12.894.492-3,tienda39@ejemplo.cl,Puerta del montacargas no cierra,ascensores_escaleras,en curso,
+223,06/10/2026,centro-alerce,Juguetes Pampa,9.893.753-6,tienda7@ejemplo.cl,Cámara del acceso no graba,seguridad,ABIERTO,
+224,06-11-2026 23:18,centro-roble,Deportes Cumbre,17.425.208-4,tienda48@ejemplo.cl,Baño de personal sin aseo,,ABIERTO,
+225,30-10-2026 00:22,centro-roble,Tienda Aurora,19.061.251-1,tienda93@ejemplo.cl,Tablero eléctrico salta cada mañana,,resuelto,31/10/2026
+226,07-10-2026 14:43,centro-alerce,Café Brisa,15.544.266-2,tienda30@ejemplo.cl,Lector de códigos no responde,sistemas,Cerrado,09/10/2026
+227,23-10-2026 12:57,centro-alerce,Librería Faro,20.063.540-K,tienda4@ejemplo.cl,Persona sospechosa merodeando la bodega,,cerrada,2026-10-24
+228,2026-10-11,centro-maiten,Óptica Lince,9.011.236-8,tienda65@ejemplo.cl,Puerta del montacargas no cierra,ascensores_escaleras,Abierto,
+229,29/10/2026,centro-alerce,Farmacia Ceibo,17.334.665-4,tienda29@ejemplo.cl,POS no conecta con el servidor,,cerrada,31/10/2026
+230,12-11-2026 05:51,centro-alerce,Óptica Lince,9.791.527-K,tienda30@ejemplo.cl,Lector de códigos no responde,,en curso,
+231,2026-09-25,centro-quillay,Zapatería Norte,16.426.635-4,tienda30@ejemplo.cl,Cortina metálica no baja,seguridad,CERRADO,30/09/2026
+232,30-09-2026 13:29,centro-quillay,Librería Faro,10.559.305-8,tienda71@ejemplo.cl,Hace demasiado calor en el local,,CERRADO,01/10/2026
+233,20-09-2026 18:50,centro-maiten,Óptica Lince,10.938.044-K,tienda98@ejemplo.cl,Aire acondicionado no enfría,,ABIERTO,
+234,07/09/2026,centro-roble,Farmacia Ceibo,14.174.826-2,tienda50@ejemplo.cl,Escalera mecánica frente al local detenida,,abierta,
+235,16/09/2026,centro-roble,Tienda Aurora,13.227.199-2,tienda36@ejemplo.cl,Wifi del local caído,sistemas,Abierto,
+236,2026-09-25,centro-maiten,Zapatería Norte,13.561.691-5,tienda13@ejemplo.cl,Luminaria de la vitrina apagada,electricidad,Cerrado,28-09-2026 19:12
+237,14/11/2026,centro-quillay,Librería Faro,10.230.602-3,tienda97@ejemplo.cl,Basureros llenos desde ayer,,abierta,
+238,25-10-2026 10:21,centro-alerce,Farmacia Ceibo,19.556.630-5,tienda30@ejemplo.cl,Cortina metálica no baja,seguridad,CERRADO,27/10/2026
+239,16/11/2026,centro-quillay,Tienda Aurora,12.761.389-3,tienda55@ejemplo.cl,Escalera mecánica frente al local detenida,ascensores_escaleras,cerrada,2026-11-19
+240,2026-12-03,centro-maiten,Farmacia Ceibo,20.117.079-6,tienda11@ejemplo.cl,Ascensor de carga atascado en piso 2,ascensores_escaleras,resuelto,08/12/2026

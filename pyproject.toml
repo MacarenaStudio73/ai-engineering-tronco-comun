@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ai-engineering-tronco-comun"
+version = "0.1.0"
+description = "Proyecto base del tronco común de AI Engineering: clasificador de tickets de soporte"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+# Ontología corporativa de estándares. Aquí se sumarán ruff, mypy y pytest cuando se agreguen al proyecto.
+dev = [
+    "ontologia-unlearni @ git+https://github.com/MacarenaStudio73/ontologia-unlearni.git@main",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ai_engineering_tronco_comun"]
+
+# Permite la referencia directa git+https en dev (requerido por hatchling).
+[tool.hatch.metadata]
+allow-direct-references = true
